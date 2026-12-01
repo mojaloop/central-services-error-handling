@@ -1,9 +1,6 @@
 disabled: false
 scan-type: source
 ignore:
-  - vulnerability: GHSA-p8wg-vrv2-v86f
-    include-aliases: true
-    reason: 'Unfixable npm transitive vulnerability: handlebars (critical severity) as of 2026-11-20'
   - vulnerability: GHSA-3g3m-2fjr-6pw4
     include-aliases: true
     reason: 'Unfixable npm transitive vulnerability: glob (moderate severity) as of 2026-11-20'
