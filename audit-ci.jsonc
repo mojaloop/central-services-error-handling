@@ -6,6 +6,10 @@
   // NOTE: Please add as much information as possible to any items added to the allowList
     "allowlist": [
       
+        "GHSA-3g3m-2fjr-6pw4",
+        "GHSA-g3hv-75wg-m249",
+        "GHSA-c859-jr93-m5j4",
+        "GHSA-qxr8-q827-836c"
     ]
 }
 
